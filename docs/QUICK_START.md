@@ -46,7 +46,7 @@ state.ActiveUnit(Side.Opp).SoulIconId = 1;
 |---|---|
 | 基础技能 | `Turn 1 \| HP 170 / 179` |
 | 我方绑定 #31 | `Turn 1 \| HP 170 / 58` |
-| 我方绑定 #31，对方装上魂印图标 #1 | `Turn 1 | HP 170 / 83` |
+| 我方绑定 #31，对方装上魂印图标 #1 \| `Turn 1 | HP 170 / 83` |
 
 若出现文件找不到的错误，检查 PowerShell 当前目录能否访问 `Seer.Battle.Next/Data/rules_production.ir.json`。将示例移到其他程序时，请把读取路径改为该程序实际使用的数据位置。
 
