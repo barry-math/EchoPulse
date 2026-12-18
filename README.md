@@ -1,6 +1,6 @@
 # EchoPulse
 
-**EchoPulse** 是 **EchoTrace（星迹回响）** 的独立开源战斗引擎核心——一个纯 C#、数据驱动的跨年代回合制 PVP 战斗内核与 AI 决策推演底座。本项目仅供机制研究与开源共创，**禁止用于商业用途**。
+**EchoPulse** 是 **EchoTrace（星迹回响）** 的独立开源战斗引擎核心——一个纯 C#、数据驱动的跨年代回合制 PVP 战斗内核与 AI 决策推演底座。**本项目仅供机制研究与开源共创，基于 GNU AGPL-3.0 协议开源——任何衍生修改或网络部署均须同等开源。**。
 
 ## 仓库结构
 
@@ -11,6 +11,8 @@
 | `Seer.Battle.Next/tests/EngineTests/` | 独立对战示例与核心回归测试 |
 | `Opponents/` | 对战 AI 抽象契约（`IOpponentController`）、战局深拷贝与前向推演底座（`BattleStateCloner`、`BattleSimulator`）、异步调度器（`DecisionWorker`）、基线随机对手与预留的 LLM 战略顾问接口（`IBattleStrategyAdvisor`） |
 | `docs/CORE_ARCHITECTURE.md` | [核心架构说明](docs/CORE_ARCHITECTURE.md)（四条核心公理、显式 `HookSlot`、统一伤害批次与双轨回合时钟） |
+| `docs/QUICK_START.md` | [快速入门](docs/QUICK_START.md)（从第一场对战到绑定技能效果与魂印对照实验） |
+| `docs/RULES_GUIDE.md` | [规则指南](docs/RULES_GUIDE.md)（按编号查规则、读懂 IR 与提交可复现 Issue） |
 
 ## 当前状态
 
